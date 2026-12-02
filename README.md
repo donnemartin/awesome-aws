@@ -426,6 +426,7 @@ AWS Repos:
 * [cfn-python-lint :fire::fire::fire::fire::fire:](https://github.com/awslabs/cfn-python-lint) - A tool for linting/validating CloudFormation.
 * [cfncluster-cookbook](https://github.com/awslabs/cfncluster-cookbook) - Sample Cookbook.
 * [cfncluster :fire::fire::fire:](https://github.com/awslabs/cfncluster) - Framework that deploys and maintains HPC clusters.
+* [constructs-for-quicksight](https://github.com/awslabs/constructs-for-quicksight) - Author QuickSight dashboards, analyses, and datasets as code, with CDK constructs.
 
 Community Repos:
 
@@ -931,6 +932,7 @@ Community Repos:
 
 AWS Repos:
 
+* [automated-security-helper](https://github.com/awslabs/automated-security-helper) - Orchestrates open source scanners for code, IaC, secrets, and dependencies.
 * [aws-sha256-agentcs](https://github.com/awslabs/aws-sha256-agentcs) - SHA256 Agent Compatibility Ccanner.
 * [aws-tvm-anonymous](https://github.com/awslabs/aws-tvm-anonymous) - Token Vending Machine for Anonymous Registration.
 * [aws-tvm-identity](https://github.com/awslabs/aws-tvm-identity) - Token Vending Machine for Identity Registration.
