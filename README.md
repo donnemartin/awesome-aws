@@ -426,6 +426,7 @@ AWS Repos:
 * [cfn-python-lint :fire::fire::fire::fire::fire:](https://github.com/awslabs/cfn-python-lint) - A tool for linting/validating CloudFormation.
 * [cfncluster-cookbook](https://github.com/awslabs/cfncluster-cookbook) - Sample Cookbook.
 * [cfncluster :fire::fire::fire:](https://github.com/awslabs/cfncluster) - Framework that deploys and maintains HPC clusters.
+* [constructs-for-quicksight](https://github.com/awslabs/constructs-for-quicksight) - Author QuickSight dashboards, analyses, and datasets as code, with CDK constructs.
 
 Community Repos:
 
