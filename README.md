@@ -931,6 +931,7 @@ Community Repos:
 
 AWS Repos:
 
+* [automated-security-helper](https://github.com/awslabs/automated-security-helper) - Orchestrates open source scanners for code, IaC, secrets, and dependencies.
 * [aws-sha256-agentcs](https://github.com/awslabs/aws-sha256-agentcs) - SHA256 Agent Compatibility Ccanner.
 * [aws-tvm-anonymous](https://github.com/awslabs/aws-tvm-anonymous) - Token Vending Machine for Anonymous Registration.
 * [aws-tvm-identity](https://github.com/awslabs/aws-tvm-identity) - Token Vending Machine for Identity Registration.
