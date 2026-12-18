@@ -462,6 +462,7 @@ Community Repos:
 * [GorillaStack/auto-tag :fire::fire:](https://github.com/GorillaStack/auto-tag) - Automatically tag AWS resources on creation, for cost assignment.
 
 ### CloudWatch
+* [CWLogAudit](https://cwlog.dkvv.click) - Browser-local analyzer for AWS CloudWatch describe-log-groups JSON exports that estimates storage costs, protects compliance prefixes, and generates dry-run retention scripts.
 
 AWS Repos:
 
